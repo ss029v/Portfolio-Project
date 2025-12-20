@@ -86,7 +86,7 @@ export const Navbar = () => {
               </a>
             ))}
              <a 
-              href="https://docs.google.com/document/d/1ov38Uvo9F2eD6naFYR5x4p3L4jn-CGrZhH6_JWV0V1o/edit?usp=sharing"
+              href="https://docs.google.com/document/d/16-Ni2IZq9gqaOjfh88ozT0MEDFXiAMCt6vUdwyYB1fA/edit?tab=t.0#heading=h.dqp673c086so"
               target="_blank"
               onClick={() => setIsOpen(false)}
               className="px-8 py-3 border border-scarlet-500 text-scarlet-500 rounded-lg text-xl font-bold"
